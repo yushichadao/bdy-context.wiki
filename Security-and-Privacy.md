@@ -1,5 +1,12 @@
 # 安全与隐私
 
+
+## 2026-12-05 相关说明
+
+- 12.5 的积分与文本修正都不改变隐私边界：会话正文、文件路径和 Token 仍只在本地解析，不上传。
+- 自动凭证扫描新增 `WorkBuddy-app.exe`、`WorkBuddy.exe` 与 `CodeBuddy CN` 进程名，仅用于本机只读查询积分余额；可用 `WORKBUDDY_NO_AUTO_CREDENTIALS=1` 关闭。
+- Cookie 解密子进程改为隐藏窗口，后台刷新不再弹出 PowerShell；token 仍不落盘、不写日志。
+
 ## 读取范围
 
 上下文看板是本地看板，解析和展示都发生在本机。它只读三类数据：

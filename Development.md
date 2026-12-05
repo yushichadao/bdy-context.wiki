@@ -1,5 +1,12 @@
 # 开发与发布
 
+
+## 2026-12-05 构建与落点
+
+- 12.5 未受控同步新的上游文件，改动都在本地层：`bin/lib/transcript.mjs`（积分口径与最后消息）、`bin/lib/update-check.mjs`（双更新源）、`bin/lib/autostart.mjs`（VBS 编码）、`bin/lib/browser-cookie.mjs`（隐藏窗口）、`bin/lib/live-credits.py`（进程名）、`upstream/client/styles/stats.css`（问号 1px）与 `bin/cli.mjs`（`--full` 强制重建）。
+- 发布仍保持项目版本 v0.90.1，技能包代号 0.90.5。Release v0.90.1 带绿色包与技能包两个附件，哈希见仓库 docs/PUBLISHING.md。
+- 改完数据用 `collect --full` 复现，避免旧详情缓存掩盖修复结果。
+
 ## 从源码重建
 
 仓库跟踪源码、内置 Node 与 Python 运行时和空桩数据，不跟踪 `dist/web/assets/` 构建产物、`app/data/` 真实快照与本机运行态文件。

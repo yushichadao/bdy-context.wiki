@@ -1,5 +1,11 @@
 # 相关链接
 
+
+## 2026-12-05 链接更新
+
+- 绿色包：仓库 Release v0.90.1 的 `bdy-context-v0.90.1.zip`；技能包：同页 `bdy-context-skill-bootstrap-v0.90.5.zip`。官网下载页也提供这两个文件。
+- 12.5 的完整变更见仓库 docs/TIMELINE.md；差异与边界见 docs/DIFFERENCES.md 和 docs/EDGE-CASES.md；运行与发布口径见 docs/OPERATIONS.md 和 docs/PUBLISHING.md。
+
 ## 本项目
 
 - 官网：https://cub3d-editor.cn/bdy-context/
