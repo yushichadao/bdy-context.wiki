@@ -12,7 +12,7 @@
 | 绿色包下载 | https://github.com/yushichadao/bdy-context/releases/latest |
 | 安全与隐私 | https://github.com/yushichadao/bdy-context/security |
 
-- 现在有两个下载：绿色包 `bdy-context-v0.90.1.zip` 和技能包 `bdy-context-skill-bootstrap-v0.90.5.zip`，仓库首页、GitHub Pages 与官网都提供。项目版本仍是 v0.90.1，技能包代号 0.90.5。
+- 现在有两个下载：绿色包 `bdy-context-v0.90.1.zip` 和技能包 `bdy-context-skill-bootstrap-v0.90.6.zip`，仓库首页、GitHub Pages 与官网都提供。项目版本仍是 v0.90.1，技能包代号 0.90.6。
 
 
 ## Wiki 导航

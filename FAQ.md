@@ -34,7 +34,7 @@
 到 https://github.com/yushichadao/bdy-context/releases/latest 下载新绿色包解压替换。仓库内 `bin/lib/update-check.mjs` 会检查本仓库 releases/latest，插件信息卡显示更新角标。
 
 问：为什么下载后多了技能包？
-答：绿色包解压即用；技能包 `bdy-context-skill-bootstrap-v0.90.5.zip` 是给技能市场或本地 skills 目录用的安装入口，首次使用时自动下载并校验 v0.90.1 绿色包，装好后不需要 Node / npm / Python。
+答：绿色包解压即用；技能包 `bdy-context-skill-bootstrap-v0.90.6.zip` 是给技能市场或本地 skills 目录用的安装入口，首次使用时自动下载并校验 v0.90.1 绿色包，装好后不需要 Node / npm / Python。
 
 问：更新角标说无法连接怎么办？
 答：12.5 起更新检查先看自有服务器 `cub3d-editor.cn/bdy-context/`，不可达才回退 GitHub。两个源都无法连接时才会提示失败，并可手动从官网或 Release 下载。

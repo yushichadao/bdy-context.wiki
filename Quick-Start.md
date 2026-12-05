@@ -7,7 +7,7 @@
 
 从 https://github.com/yushichadao/bdy-context/releases/latest 下载 `bdy-context-v0.88.0.zip`，解压到任意目录。包内 `app/data/` 只有空桩，不含任何人的会话正文。
 
-- 下载分两种：绿色包 `bdy-context-v0.90.1.zip` 解压即用；技能包 `bdy-context-skill-bootstrap-v0.90.5.zip` 给技能市场或本地 skills 目录，首次使用时自动下载并校验绿色包。两处落地页和仓库首页都能拿到。
+- 下载分两种：绿色包 `bdy-context-v0.90.1.zip` 解压即用；技能包 `bdy-context-skill-bootstrap-v0.90.6.zip` 给技能市场或本地 skills 目录，首次使用时自动下载并校验绿色包。两处落地页和仓库首页都能拿到。
 
 
 ## 打开看板

@@ -39,5 +39,5 @@ Vite 构建期 transform 负责把上游界面接到本机实现，包括 API sh
 
 返回 [Wiki 首页](Home)。
 
-- 发布仍保持项目版本 v0.90.1，技能包代号 0.90.5。Release v0.90.1 带绿色包与技能包两个附件，哈希见仓库 docs/PUBLISHING.md。
+- 发布仍保持项目版本 v0.90.1，技能包代号 0.90.6。Release v0.90.1 带绿色包与技能包两个附件，哈希见仓库 docs/PUBLISHING.md。
 
