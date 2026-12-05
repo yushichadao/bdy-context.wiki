@@ -1,12 +1,6 @@
 # 开发与发布
 
 
-## 2026-12-05 构建与落点
-
-- 12.5 未受控同步新的上游文件，改动都在本地层：`bin/lib/transcript.mjs`（积分口径与最后消息）、`bin/lib/update-check.mjs`（双更新源）、`bin/lib/autostart.mjs`（VBS 编码）、`bin/lib/browser-cookie.mjs`（隐藏窗口）、`bin/lib/live-credits.py`（进程名）、`upstream/client/styles/stats.css`（问号 1px）与 `bin/cli.mjs`（`--full` 强制重建）。
-- 发布仍保持项目版本 v0.90.1，技能包代号 0.90.5。Release v0.90.1 带绿色包与技能包两个附件，哈希见仓库 docs/PUBLISHING.md。
-- 改完数据用 `collect --full` 复现，避免旧详情缓存掩盖修复结果。
-
 ## 从源码重建
 
 仓库跟踪源码、内置 Node 与 Python 运行时和空桩数据，不跟踪 `dist/web/assets/` 构建产物、`app/data/` 真实快照与本机运行态文件。
@@ -19,6 +13,9 @@ node bin/cli.mjs serve --port 4178
 
 前端源码改动后必须重新构建，Release 包里的产物才会生效。构建只写 `dist/web/`，不修改 `upstream/`。
 
+- 改完数据用 `collect --full` 复现，避免旧详情缓存掩盖修复结果。
+
+
 ## 构建期改写
 
 Vite 构建期 transform 负责把上游界面接到本机实现，包括 API shim、积分文案、Token 页脚口径、更新提示与版本角标。transform 依赖对上游源码的字符串或正则匹配，上游升级后必须逐项校验命中，不能整包覆盖。
@@ -26,6 +23,9 @@ Vite 构建期 transform 负责把上游界面接到本机实现，包括 API sh
 ## upstream 边界
 
 `upstream/` 是 dsh-context 源码快照，原样保留，不直接编辑。树哈希的权威值和核验命令只在仓库 `docs/PUBLISHING.md` 维护。移植对象是项目本身，不是某个具体上游版本的完整快照。
+
+- 12.5 未受控同步新的上游文件，改动都在本地层：`bin/lib/transcript.mjs`（积分口径与最后消息）、`bin/lib/update-check.mjs`（双更新源）、`bin/lib/autostart.mjs`（VBS 编码）、`bin/lib/browser-cookie.mjs`（隐藏窗口）、`bin/lib/live-credits.py`（进程名）、`upstream/client/styles/stats.css`（问号 1px）与 `bin/cli.mjs`（`--full` 强制重建）。
+
 
 ## 发布流程
 
@@ -38,3 +38,6 @@ Vite 构建期 transform 负责把上游界面接到本机实现，包括 API sh
 发布边界与检查清单见仓库 `docs/PUBLISHING.md`。
 
 返回 [Wiki 首页](Home)。
+
+- 发布仍保持项目版本 v0.90.1，技能包代号 0.90.5。Release v0.90.1 带绿色包与技能包两个附件，哈希见仓库 docs/PUBLISHING.md。
+

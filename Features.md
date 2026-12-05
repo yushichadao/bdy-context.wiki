@@ -10,12 +10,6 @@
 | 编队与洞察 | 当前 Agent、父级和子 Agent 是什么关系；多个会话合起来看上下文怎么变化。 |
 
 
-## 2026-12-05 能力修正
-
-- 会话卡片的“最后消息”在 CodeBuddy 上恢复：用户正文改为识别 `system-reminder` 结束标签后的内容，不再只认 `user_query` 标签。
-- 积分与 WorkBuddy 对称：CodeBuddy 汇总每轮所有模型调用的 `rawUsage.credit`，free 额度 `original_credit` 按官网记 0；WorkBuddy 仍从本地库 `session_usage.credit_json` 直出。上下文上限也按当前会话模型自适应。
-- 统计卡片“用户”旁的问号圈下移 1px，与文字垂直居中。
-
 ## 阅读细节
 
 - 看板内可切换 WorkBuddy、CodeBuddy 或两者合看。
@@ -28,3 +22,10 @@
 界面细节的由来见仓库 `docs/DIFFERENCES.md`。
 
 返回 [Wiki 首页](Home)。
+
+- 会话卡片的“最后消息”在 CodeBuddy 上恢复：用户正文改为识别 `system-reminder` 结束标签后的内容，不再只认 `user_query` 标签。
+
+- 积分与 WorkBuddy 对称：CodeBuddy 汇总每轮所有模型调用的 `rawUsage.credit`，free 额度 `original_credit` 按官网记 0；WorkBuddy 仍从本地库 `session_usage.credit_json` 直出。上下文上限也按当前会话模型自适应。
+
+- 统计卡片“用户”旁的问号圈下移 1px，与文字垂直居中。
+
