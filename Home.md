@@ -1,6 +1,6 @@
 # 上下文看板 Wiki
 
-上下文看板是 Windows 桌面上 WorkBuddy / CodeBuddy 的本地上下文看板，移植自 bowenliang123 的 dsh-context 项目。对外产品名是“上下文看板”，界面按简体中文、English、日本語、Español、Français、Deutsch、Русский、Português 八种语言显示对应翻译；代号 bdy-context 是技术标识，任何语言下都保留英文，用作技能名、目录名和命令名。当前版本 v0.88.0，版本号随上游 dsh-context 发布同步；本项目不是 dsh-context 的官方版本，也不表示获得上游背书。
+上下文看板是 Windows 桌面上 WorkBuddy / WorkBuddy Code 的本地上下文看板，移植自 bowenliang123 的 dsh-context 项目。对外产品名是“上下文看板”，界面按简体中文、English、日本語、Español、Français、Deutsch、Русский、Português 八种语言显示对应翻译；代号 bdy-context 是技术标识，任何语言下都保留英文，用作技能名、目录名和命令名。当前版本 v0.99.0，版本号随上游 dsh-context 发布同步；本项目不是 dsh-context 的官方版本，也不表示获得上游背书。
 
 
 ## 快速入口
@@ -12,7 +12,7 @@
 | 绿色包下载 | https://github.com/yushichadao/bdy-context/releases/latest |
 | 安全与隐私 | https://github.com/yushichadao/bdy-context/security |
 
-- 现在有两个下载：绿色包 `bdy-context-v0.90.1.zip` 和技能包 `bdy-context-skill-bootstrap-v0.90.6.zip`，仓库首页、GitHub Pages 与官网都提供。项目版本仍是 v0.90.1，技能包代号 0.90.6。
+- 现在有两个下载：绿色包 `bdy-context-v0.99.0.zip` 和技能包 `bdy-context-skill-bootstrap-v0.99.0.zip`，仓库首页、GitHub Pages 与官网都提供。项目版本仍是 v0.99.0，技能包代号 0.99.0。
 
 
 ## Wiki 导航
@@ -28,13 +28,14 @@
 ## 它在做什么
 
 它把两端在本机生成的 JSONL 会话转换成可读面板，回答三个问题：Agent 正在携带什么，这些内容从哪里来，它们如何被使用。解析、统计和展示都发生在本机；唯一出站请求是读取当前账号本人的余额。
+- 12.23 随上游同步到 v0.99.0，对外名称统一为 WorkBuddy Code；采集器 `writeAtomic` 临时文件名加自增序号，消除并发写详情时的 rename ENOENT 竞态。目录、进程名、环境变量与日志路径等固定技术键值保持兼容。
 
-- CodeBuddy 积分改为按每轮全部模型调用的 `rawUsage.credit` 汇总，free 额度 `original_credit` 按官网消耗明细记 0；一次 21.9M 令牌会话从 36.20 修正为 578.15，与 WorkBuddy 口径对称。
+- WorkBuddy Code 积分改为按每轮全部模型调用的 `rawUsage.credit` 汇总，free 额度 `original_credit` 按官网消耗明细记 0；一次 21.9M 令牌会话从 36.20 修正为 578.15，与 WorkBuddy 口径对称。
 
 
 ## 支持范围
 
-只适配 Windows 桌面上的 WorkBuddy / CodeBuddy。不支持 macOS、Linux 或纯浏览器部署；网页部署也不具备本机系统打开能力。
+只适配 Windows 桌面上的 WorkBuddy / WorkBuddy Code。不支持 macOS、Linux 或纯浏览器部署；网页部署也不具备本机系统打开能力。
 
 - 更新检查加自有服务器源，服务器不可达时回退 GitHub；五个 `.bat` 必须以管理员身份运行；保活脚本改 UTF-16LE，中文路径不再报错。完整条目见仓库 docs/TIMELINE.md。
 

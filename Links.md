@@ -10,7 +10,7 @@
 - 私有漏洞报告：https://github.com/yushichadao/bdy-context/security/advisories/new
 - Issue：https://github.com/yushichadao/bdy-context/issues
 
-- 绿色包：仓库 Release v0.90.1 的 `bdy-context-v0.90.1.zip`；技能包：同页 `bdy-context-skill-bootstrap-v0.90.6.zip`。官网下载页也提供这两个文件。
+- 绿色包：仓库 Release v0.99.0 的 `bdy-context-v0.99.0.zip`；技能包：同页 `bdy-context-skill-bootstrap-v0.99.0.zip`。官网下载页也提供这两个文件。
 
 
 ## 文档

@@ -12,7 +12,7 @@
 
 ## 阅读细节
 
-- 看板内可切换 WorkBuddy、CodeBuddy 或两者合看。
+- 看板内可切换 WorkBuddy、WorkBuddy Code 或两者合看。
 - 会话标题和路径取自 transcript 的真实值，Windows 反斜杠保持完整。
 - 子 Agent 不单列为会话，但在时间线、统计和编队里完整保留。
 - 长列表每页 50 条，列表窗口按视口高度固定并内部滚动，翻页器贴卡片底。
@@ -23,9 +23,9 @@
 
 返回 [Wiki 首页](Home)。
 
-- 会话卡片的“最后消息”在 CodeBuddy 上恢复：用户正文改为识别 `system-reminder` 结束标签后的内容，不再只认 `user_query` 标签。
+- 会话卡片的“最后消息”在 WorkBuddy Code 上恢复：用户正文改为识别 `system-reminder` 结束标签后的内容，不再只认 `user_query` 标签。
 
-- 积分与 WorkBuddy 对称：CodeBuddy 汇总每轮所有模型调用的 `rawUsage.credit`，free 额度 `original_credit` 按官网记 0；WorkBuddy 仍从本地库 `session_usage.credit_json` 直出。上下文上限也按当前会话模型自适应。
+- 积分与 WorkBuddy 对称：WorkBuddy Code 汇总每轮所有模型调用的 `rawUsage.credit`，free 额度 `original_credit` 按官网记 0；WorkBuddy 仍从本地库 `session_usage.credit_json` 直出。上下文上限也按当前会话模型自适应。
 
 - 统计卡片“用户”旁的问号圈下移 1px，与文字垂直居中。
 
